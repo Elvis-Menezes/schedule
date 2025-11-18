@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Schedule — E[X]PECTATIONS'25</title>
+    <meta name="description" content="Day 1 and Day 2 schedules (images) for E[X]PECTATIONS'25" />
+    <style>
+      :root{font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+      body{margin:0;padding:30px;background:black;color:#111;display:flex;flex-direction:column;align-items:center;gap:24px}
+      header{max-width:900px;text-align:center}
+      h1{margin:.2rem 0;font-size:1.8rem}
+      p.lead{margin:0;color:#444}
+      .schedules{display:flex;flex-direction:row;gap:20px;flex-wrap:wrap;justify-content:center;width:100%;max-width:1100px}
+      .card{width:520px;background:#f8f9fb;border:1px solid #e6e9ee;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(15,15,15,0.06);text-align:center}
+      .card img{max-width:100%;height:auto;border-radius:6px}
+      .caption{margin:10px 0 0 0;font-weight:600;color:#222}
+      .sub{font-size:.95rem;color:#666;margin-top:6px}
+      .download{display:inline-block;margin-top:10px;padding:8px 12px;background:#ff6b35;color:#fff;border-radius:6px;text-decoration:none}
+      footer{margin-top:20px;color:#666;font-size:.9rem}
+      @media (max-width:600px){.card{width:100%}}
+
+  /* Simple top nav with logos */
+  /* Nav background set to transparent to avoid darkening the hero */
+  .top-nav{position:fixed;top:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;z-index:10;background:transparent;backdrop-filter:none}
+      .top-nav .logo-left img,.top-nav .logo-right img{height:44px;display:block}
+      .page-body{padding-top:84px} /* ensure content not behind fixed nav */
+    </style>
+  </head>
+  <body>
+    <!-- Top navigation with left and right logos -->
+    <nav class="top-nav" aria-label="Main navigation">
+      <div class="logo-left">
+        <a href="index.html"><img src="Images/ex-logo.png" alt="E[X]PECTATIONS logo"></a>
+      </div>
+      <div class="logo-right">
+        <a href="https://christuniversity.in" target="_blank" rel="noopener noreferrer"><img src="Images/christ-logo.png" alt="Christ University logo"></a>
+      </div>
+    </nav>
+
+    <div class="page-body">
+    <!-- Hero background section (from original page) -->
+    <section id="home" class="hero-section" style="width:100%;">
+      <!-- Video background (will fallback to poster image if video missing) -->
+      <video class="hero-video" playsinline muted loop poster="Images/hero-poster.jpg" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;">
+        <img src="Images/hero-poster.jpg" alt="hero poster" style="width:100%;height:100%;object-fit:cover;">
+      </video>
+
+  <!-- Gradient overlay removed to keep hero image bright -->
+  <!-- overlay intentionally removed -->
+
+      <!-- Floating suits (decorative) -->
+      <div class="floating-suits" style="position:absolute;inset:0;z-index:2;pointer-events:none;">
+        <div style="position:absolute;left:8%;top:20%;font-size:28px;opacity:0.14">♠</div>
+        <div style="position:absolute;right:10%;top:30%;font-size:32px;opacity:0.12">♥</div>
+        <div style="position:absolute;left:20%;bottom:20%;font-size:26px;opacity:0.09">♦</div>
+        <div style="position:absolute;right:18%;bottom:18%;font-size:24px;opacity:0.1">♣</div>
+      </div>
+
+      <!-- Hero content placeholder to ensure height -->
+      <div style="position:relative;z-index:3;padding:80px 20px 60px 20px;display:flex;align-items:center;justify-content:center;">
+        <div style="text-align:center;color:white;max-width:1100px;">
+          <h1 style="margin:0;font-size:2.4rem;letter-spacing:1px">E[X]PECTATIONS <span style="color:#ffb47a">'25</span></h1>
+          <p style="margin:6px 0 0;color:rgba(255,255,255,0.9)">Paradox: Turning Data Mysteries into Insights — Schedule</p>
+        </div>
+      </div>
+    </section>
+
+    <header>
+      <h1>Schedule — E[X]PECTATIONS'25</h1>
+    </header>
+
+    <section class="schedules">
+      <div class="card">
+        <div class="caption">Day 1 — November 19, 2025</div>
+        <img src="Images/day1.png" alt="Day 1 schedule" onerror="this.style.display='none';document.getElementById('err1').style.display='block'"/>
+        <div id="err1" style="display:none;color:#b00;margin-top:8px">Image not found: Images/day1.png</div>
+        <div class="sub">Open image in a new tab or download</div>
+        <a class="download" href="Images/day1.png" download>Download Day 1</a>
+      </div>
+
+      <div class="card">
+        <div class="caption">Day 2 — November 20, 2025</div>
+        <img src="Images/day2.png" alt="Day 2 schedule" onerror="this.style.display='none';document.getElementById('err2').style.display='block'"/>
+        <div id="err2" style="display:none;color:#b00;margin-top:8px">Image not found: Images/day2.png</div>
+        <div class="sub">Open image in a new tab or download</div>
+        <a class="download" href="Images/day2.png" download>Download Day 2</a>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+      If images are not visible, please ensure the files <code>Images/day1.png</code> and <code>Images/day2.png</code> exist in the project folder. Open this file in your browser (double-click <code>schedule.html</code>) to view.
+    </footer>
+  </body>
+</html>
